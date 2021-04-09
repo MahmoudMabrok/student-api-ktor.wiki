@@ -104,3 +104,22 @@ fun Application.module(testing: Boolean = false) {
 - we post request, we should set Content-Type to `application/json`
 
 ## screenshots 
+# get [list all]
+![Screenshot from 2021-04-09 21-13-35](https://user-images.githubusercontent.com/13488900/114229726-86b3fd00-9978-11eb-81ff-959a86125766.png)
+
+# get [success] [found with id]
+![Screenshot from 2021-04-09 21-15-55](https://user-images.githubusercontent.com/13488900/114229935-caa70200-9978-11eb-9960-66034519f0c2.png)
+]
+
+#  get [failed], not found]
+![Screenshot from 2021-04-09 21-14-46](https://user-images.githubusercontent.com/13488900/114229861-af3bf700-9978-11eb-83cd-807b2e14850b.png)
+
+# Post 
+![Screenshot from 2021-04-09 19-13-06](https://user-images.githubusercontent.com/13488900/114229341-fc6b9900-9977-11eb-8062-0a6121dbecc0.png)
+
+
+# Delete [success]
+![Screenshot from 2021-04-09 19-15-09](https://user-images.githubusercontent.com/13488900/114229338-fb3a6c00-9977-11eb-9674-0f2986c19b76.png)
+# Delete [failed]
+![Screenshot from 2021-04-09 19-14-44](https://user-images.githubusercontent.com/13488900/114229340-fbd30280-9977-11eb-8c9f-44cb35928680.png)
+
